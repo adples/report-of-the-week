@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "build": "tailwindcss -i ./public/css/src/styles.css -o ./public/css/dist/styles.css --minify",
+    "watch": "tailwindcss -i ./public/css/src/styles.css -o ./public/css/dist/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}

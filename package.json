@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "postcss ./public/css/src/styles.css -o ./public/css/dist/styles.css",
+    "watch": "postcss ./public/css/src/styles.css -o ./public/css/dist/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.0"
+  }
+}

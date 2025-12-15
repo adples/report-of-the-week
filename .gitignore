@@ -1,0 +1,75 @@
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs / Editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# Node / Build tools
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Composer
+# =========================
+vendor/
+composer.lock
+
+# =========================
+# Build / Compiled assets
+# =========================
+dist/
+build/
+assets/dist/
+assets/build/
+
+# Source maps
+*.map
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# WordPress junk (plugin-safe)
+# =========================
+*.log
+*.cache
+*.tmp
+
+# WP CLI
+.wp-cli.yml
+
+# =========================
+# Testing
+# =========================
+coverage/
+.phpunit.result.cache
+
+# =========================
+# Packaging / Releases
+# =========================
+*.zip
+*.tar.gz
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.swp
+*.pid

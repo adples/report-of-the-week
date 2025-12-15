@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+/* Beautiful number input spinner styling */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  appearance: textfield;
+}
+
+/* Custom spinner button styling */
+.rotw-number-input {
+  position: relative;
+}
+
+.rotw-number-input input[type="number"] {
+  padding-right: 2rem;
+}
+
+.rotw-number-spinner {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  pointer-events: none;
+}
+
+.rotw-spinner-btn {
+  width: 1.25rem;
+  height: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  pointer-events: auto;
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition: all 0.15s ease;
+  user-select: none;
+  border-radius: 0.25rem;
+  color: rgb(107 114 128);
+}
+
+.rotw-spinner-down {
+  transform: rotate(-90deg);
+}
+
+.rotw-spinner-up {
+  transform: rotate(90deg);
+  margin-left: 1px;
+}
+
+.rotw-spinner-btn:hover {
+  background-color: rgb(229 231 235);
+  color: rgb(37 99 235);
+}
+
+.rotw-spinner-btn:active {
+  background-color: rgb(219 234 254);
+}
+
+/* Custom select dropdown styling */
+.rotw-select {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.rotw-select select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 2rem;
+  background-image: none;
+}
+
+.rotw-select::after {
+  content: "❮";
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%) rotate(-90deg);
+  pointer-events: none;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: rgb(107 114 128);
+}
+
+.rotw-select select:hover::after,
+.rotw-select:hover::after {
+  color: rgb(37 99 235);
+}
+
+.rotw-select select:focus::after,
+.rotw-select:focus::after {
+  color: rgb(37 99 235);
+}
+
+/* Modal styling */
+#row-video-modal {
+  display: none;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+#row-video-modal.active {
+  display: flex;
+}
+
+/* 16:9 aspect ratio for video container */
+.pt-56\.25 {
+  padding-top: 56.25%;
+}
